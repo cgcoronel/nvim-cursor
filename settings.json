@@ -7,6 +7,8 @@
   "workbench.editor.empty.hint": "hidden",
   "workbench.editor.enablePreview": false,
   "workbench.editor.showTabs": "none",
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 4,
   "window.commandCenter": false,
   "workbench.startupEditor": "none",
   "workbench.statusBar.visible": false,
@@ -28,7 +30,7 @@
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.cursorBlinking": "phase",
   "editor.smoothScrolling": true,
-  "editor.lineNumbers": "on",
+  "editor.lineNumbers": "relative",
   "editor.stickyScroll.enabled": false,
   "editor.formatOnSave": true,
   "editor.codeActionsOnSave": {
@@ -80,19 +82,12 @@
   "typescript.updateImportsOnFileMove.enabled": "always",
   "typescript.preferences.importModuleSpecifier": "shortest",
   "javascript.updateImportsOnFileMove.enabled": "always",
-  // AWS/Pulumi specific
-  "files.associations": {
-    "*.tf": "hcl",
-    "*.tfvars": "hcl"
-  },
-  "yaml.schemas": {
-    "https://json.schemastore.org/pulumi.json": "**/Pulumi.yaml"
-  },
   // Performance optimizations
   "files.watcherExclude": {
     "**/node_modules/**": true,
     "**/dist/**": true,
-    "**/.pulumi/**": true
+    "**/.pulumi/**": true,
+    "**/coverage/**": true
   },
   "search.exclude": {
     "**/node_modules": true,
@@ -126,32 +121,10 @@
     "input.border": "#242732",
     "focusBorder": "#242732",
     // borde
-    "surface.border": "#151823",
-    "[Mayukai Mono]": {
-      "editorGroupHeader.tabsBackground": "#151823",
-      "editorGroupHeader.noTabsBackground": "#151823",
-      // linea de titulo
-      "titleBar.border": "#151823",
-      // linea header/editor
-      // "editorGroupHeader.border": "#20242f",
-      // linea entre grupos/paneles
-      "editorGroup.border": "#20242f",
-      // separador general de paneles
-      "panel.border": "#20242f",
-      // sidebar
-      "sideBar.border": "#20242f",
-      // Sidebar
-      "sideBar.background": "#151823",
-      "sideBarSectionHeader.background": "#151823",
-      "sideBarTitle.foreground": "#6b728a",
-      "activityBar.background": "#151823",
-      "activityBar.inactiveForeground": "#6b728a",
-      "auxiliaryBar.background": "#151823",
-      "auxiliaryBar.border": "#20242f"
-    }
+    "surface.border": "#151823"
   },
   "window.autoDetectColorScheme": false,
-  "workbench.colorTheme": "Mayukai Mono",
+  "workbench.colorTheme": "Mayukai Midnight",
   "workbench.activityBar.location": "hidden",
   "workbench.panel.showLabels": false,
   "git.showActionButton": false,
