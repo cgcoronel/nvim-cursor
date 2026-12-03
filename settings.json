@@ -28,10 +28,10 @@
   "editor.scrollbar.verticalScrollbarSize": 0,
   "editor.scrollbar.horizontalScrollbarSize": 0,
   "editor.cursorSmoothCaretAnimation": "on",
+  "editor.stickyScroll.enabled": true,
   "editor.cursorBlinking": "phase",
-  "editor.smoothScrolling": true,
+  "editor.smoothScrolling": false,
   "editor.lineNumbers": "relative",
-  "editor.stickyScroll.enabled": false,
   "editor.formatOnSave": true,
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
