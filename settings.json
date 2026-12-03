@@ -81,6 +81,8 @@
   // TypeScript/JavaScript specific
   "typescript.updateImportsOnFileMove.enabled": "always",
   "typescript.preferences.importModuleSpecifier": "shortest",
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "telemetry.telemetryLevel": "off",
   "javascript.updateImportsOnFileMove.enabled": "always",
   // Performance optimizations
   "files.watcherExclude": {
